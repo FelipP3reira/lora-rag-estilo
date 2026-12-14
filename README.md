@@ -4,7 +4,7 @@ Trabalho 13 da disciplina de IA (ADS, IFSP Capivari). Dois cadernos do Colab:
 
 | Caderno | O que faz | Abrir |
 |---|---|---|
-| `notebooks/01_lora_estilo_felipe.ipynb` | Fine-tuning com LoRA (implementado à mão) do Qwen3.5-2B nos meus textos e export do `pesos.pt` | [Colab](https://colab.research.google.com/github/FelipP3reira/lora-rag-estilo/blob/main/notebooks/01_lora_estilo_felipe.ipynb) |
+| `notebooks/01_lora_estilo_felipe.ipynb` | Fine-tuning com LoRA (implementado à mão) do Qwen3-1.7B nos meus textos e export do `pesos.pt` | [Colab](https://colab.research.google.com/github/FelipP3reira/lora-rag-estilo/blob/main/notebooks/01_lora_estilo_felipe.ipynb) |
 | `notebooks/02_rag_com_lora_estilo.ipynb` | Recria o modelo, carrega o `pesos.pt`, monta o RAG e compara base+RAG × LoRA+RAG × LoRA | [Colab](https://colab.research.google.com/github/FelipP3reira/lora-rag-estilo/blob/main/notebooks/02_rag_com_lora_estilo.ipynb) |
 
 ## Como rodar
